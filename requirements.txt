@@ -1,0 +1,11 @@
+# --- Core Components (Selective Install) ---
+# We install the 'core' only to avoid the meta-package dependency soup
+agent-framework
+
+# --- Azure & Reasoning ---
+# Use the official Azure AI Projects library which handles OpenAI dependencies
+azure-identity
+
+# --- Database (Optimized for Intel Mac) ---
+pymssql
+python-dotenv
