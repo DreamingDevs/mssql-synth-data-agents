@@ -9,3 +9,6 @@ azure-identity
 # --- Database (Optimized for Intel Mac) ---
 pymssql
 python-dotenv
+
+# --- MCP --- 
+mcp
